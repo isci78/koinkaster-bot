@@ -19,7 +19,7 @@ from telegram.ext import (
 # BOT CONFIGURATION
 # =====================================
 
-TOKEN = os.getenv("9143177491:AAGipCC5uEuQwIGStqBqs50E7SgzHh5-KgM")
+TOKEN = os.getenv(")
 
 if not TOKEN:
     raise ValueError("Please set your BOT_TOKEN environment variable.")
